@@ -1,7 +1,7 @@
 public class Calculadora {
 
     public static void main(String[] args) {
-        System.out.println("Bienvenido a la calculadora de Nataly Navarrete");
+        System.out.println("MENSAJE EQUIVOCADO");
     }
 
     public int sumar(int a, int b) {
